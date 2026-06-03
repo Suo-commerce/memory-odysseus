@@ -45,7 +45,6 @@ Usage:
 
 import argparse
 import json
-import os
 import platform
 import shutil
 import subprocess
@@ -53,7 +52,6 @@ import sys
 import urllib.request
 import urllib.error
 from pathlib import Path
-from datetime import datetime, timezone
 
 
 # ─── Constants ────────────────────────────────────────────────────────────────
@@ -224,7 +222,7 @@ def install_skill(odysseus_dir: Path) -> bool:
 
     if not skill_source.exists():
         print(f"  ✗ Skill file not found at {skill_source}")
-        print(f"    Download from: https://github.com/Suo-commerce/memory-odysseus")
+        print("    Download from: https://github.com/Suo-commerce/memory-odysseus")
         return False
 
     # Odysseus skills can be in different locations
@@ -569,7 +567,7 @@ Examples:
         print(f"  Importing from: {chroma_dir}")
         stats = import_chromadb(chroma_dir, args.port, dry_run=args.dry_run)
         print()
-        print(f"  Import complete:")
+        print("  Import complete:")
         print(f"    Found:    {stats['found']}")
         print(f"    Imported: {stats['imported']} (passed surprise gate)")
         print(f"    Filtered: {stats['filtered']} (already known)")
