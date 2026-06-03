@@ -1,0 +1,56 @@
+# Generation Timestamp: 2026-06-03T19:00:00Z
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astral-memory-odysseus"
+version = "1.0.0"
+description = "Astral Core Memory integration for Odysseus — surprise-gated AI memory with offline embeddings, tier lifecycle, and fleet sync. No API keys required."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Suocommerce", email = "jarmo@suocommerce.com"},
+]
+keywords = [
+    "odysseus",
+    "memory",
+    "ai-memory",
+    "mcp",
+    "astral-core",
+    "offline",
+    "local-first",
+    "surprise-gating",
+    "fleet-sync",
+    "llm-memory",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://orbitalfortress.com"
+Repository = "https://github.com/Suo-commerce/memory-odysseus"
+Documentation = "https://github.com/Suo-commerce/memory-odysseus#-quick-start"
+"Astral Core" = "https://github.com/Suo-commerce/astralcore"
+"Bug Tracker" = "https://github.com/Suo-commerce/memory-odysseus/issues"
+
+[project.scripts]
+astral-odysseus-setup = "astral_odysseus_setup:main"
+
+[tool.setuptools]
+py-modules = ["astral_odysseus_setup"]
+
+[tool.setuptools.package-data]
+"*" = ["skills/*.md"]
